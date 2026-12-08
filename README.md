@@ -12,9 +12,10 @@ Diploma Student | Java | Python | Web Development
 - Git & GitHub  
 
 ### 📌 Projects
-- Smart Waste Management System  
+- Chemical Ineventory Managament  
 - Weather App
-- Contact Management
+- Sarvrograha AI
+- Seatsmart
 
 ### 📫 Contact
 - GitHub: https://github.com/tanmayawate8
